@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply antialiased;
+    }
+}
+
+@layer utilities {
+    /* Hero Parallax Effect */
+    .hero-parallax {
+        transition: transform 0.5s ease-out;
+        will-change: transform;
+    }
+    
+    /* CTA Parallax Effect */
+    .cta-parallax {
+        transition: transform 0.5s ease-out;
+        will-change: transform;
+    }
+    
+    /* Scroll Reveal - Initial State */
+    .scroll-reveal {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+}
